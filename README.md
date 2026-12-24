@@ -184,6 +184,7 @@ Benchmarks used to evaluate worldwide image geolocalization methods, ordered by 
 | [GeoArena](https://arxiv.org/abs/2509.04334) | 2026 | Web images | Reasoning, Human preference |
 | [GeoRC](https://arxiv.org/abs/2601.21278) | 2026 | GeoGuessr | Reasoning |
 | [ERGeoBench](https://arxiv.org/abs/2605.31251) | 2026 | Street View | Accuracy, Reasoning, Embodied |
+| [GeoBiaset](https://arxiv.org/abs/2611.06085) | 2026 | Existing datasets | Bias |
 
 ## Performance Summary
 
